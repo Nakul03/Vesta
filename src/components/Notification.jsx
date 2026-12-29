@@ -26,7 +26,7 @@ const Notification = () => {
     }, [isOpen]);
 
     const fetchAsteroidData = async () => {
-        const API_KEY = 'MwfPBwoFvtIiQXrn41tXzIW5AtxBxGl5PXH6lVCZ';
+        const API_KEY = import.meta.env.VITE_NASA_API_KEY || 'DEMO_KEY';
         const today = new Date().toISOString().split('T')[0];
         const apiUrl = `https://api.nasa.gov/neo/rest/v1/feed?start_date=${today}&end_date=${today}&api_key=${API_KEY}`;
 

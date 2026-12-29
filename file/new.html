@@ -148,7 +148,7 @@ var craterData=null, quakeData=null, tsunamiData=null;
 
 async function loadAsteroids(){
     try{
-        let res=await fetch(`https://api.nasa.gov/neo/rest/v1/neo/browse?api_key=NHPtmmQW98f68U57yRk7WljMlugkWbdF9DplbbCa`);
+        let res=await fetch(`https://api.nasa.gov/neo/rest/v1/neo/browse?api_key=DEMO_KEY`);
         let data=await res.json();
         asteroids=data.near_earth_objects.map(a=>({name:a.name,diameter:((a.estimated_diameter.meters.estimated_diameter_max+a.estimated_diameter.meters.estimated_diameter_min)/2),size:a.estimated_diameter.meters.estimated_diameter_max}));
         selectedAsteroid=asteroids[0];

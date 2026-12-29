@@ -20,7 +20,7 @@ const INITIAL_ASTEROIDS = [
     { name: "Asteroid 3 (50m)", diameter: 50.0, size: 60 },
 ];
 
-const nasaApiKey = "NHPtmmQW98f68U57yRk7WljMlugkWbdF9DplbbCa"; 
+const nasaApiKey = import.meta.env.VITE_NASA_API_KEY || 'DEMO_KEY'; 
 
 const AsteroidLauncher = () => {
     const [view, setView] = useState('hero'); // 'hero', 'selector', 'launch', 'impact'
